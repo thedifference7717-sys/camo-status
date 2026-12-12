@@ -21,8 +21,8 @@ concurrency:
   group: seals
   cancel-in-progress: false
 env:
-  # Seed P2P endpoints Seal Harbor tests (stagenet now; mainnet port 19740 from Dec 14).
-  SEEDS: '34.171.218.2:39740 3.134.132.214:39740'
+  # Seed P2P endpoints Seal Harbor tests (mainnet P2P port 19740 since the Dec 14 seed switch).
+  SEEDS: '34.171.218.2:19740 3.134.132.214:19740'
 jobs:
   seals:
     runs-on: ubuntu-latest
